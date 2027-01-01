@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Teste de QI e lógica</title>
+<meta name="claude:search" content="Teste de QI e lógica em português, feito para celular. Traz um teste de 30 perguntas com tempo e estimativa de QI, treino com explicações, 15 dilemas morais com perfil de decisão e seis exercícios de memória, lógica e raciocínio. Visual rosa e vinho com matrizes de figuras geométricas. Também conhecido como teste de inteligência, brain training, matrizes de Raven.">
+<meta name="description" content="Teste de QI e lógica grátis em português: 30 perguntas, treino, dilemas e exercícios de memória e raciocínio.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f7b0ca,#2b0a1d);--ink:light-dark(#34091f,#ffdce9);--paper:light-dark(#fff8fb,#43142f);--fig:light-dark(#34091f,#ffdce9);--acc:light-dark(#cf2710,#ff8264);--on:light-dark(#fff,#2b0a1d);--ok:light-dark(#0c6a3c,#86e3ae);--soft:light-dark(#fbd3e1,#5b2042)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Lexend,system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+main{max-width:1080px;margin:auto;padding:22px 16px 56px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(36px,9vw,52px);line-height:1.05;font-weight:800;letter-spacing:-.02em}h2{font-size:clamp(24px,6vw,32px);line-height:1.12;font-weight:800}h3{font-size:18px;font-weight:600;line-height:1.3}
+button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}button:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:3px}button:disabled{opacity:.4;cursor:default}
+svg{display:block;width:100%}[hidden]{display:none!important}
+.bt{min-height:50px;padding:10px 18px;border:2px solid var(--ink);border-radius:12px;background:var(--paper);font-weight:600}
+.forte{background:var(--acc);color:var(--on);border-color:var(--acc)}
+.dois{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}
+.lk{background:none;border:0;min-height:44px;padding:0;text-decoration:underline;text-underline-offset:4px}
+.hero{display:grid;gap:22px}.hero p{margin-top:12px;max-width:46ch}.hero .dois{max-width:440px}
+.fb{min-height:48px;padding-top:12px}
+.paper{background:var(--paper);border-radius:18px;padding:16px}
+.mat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px;background:var(--fig);border:3px solid var(--fig);max-width:330px;margin:auto}.mat div{background:var(--paper);aspect-ratio:1;padding:6%}.mat .q{display:grid;place-items:center;font-size:40px;font-weight:800;color:var(--acc)}
+.solo{width:190px;max-width:60%;margin:auto}.obs{text-align:center;font-size:14px;margin-top:6px}
+.iso polygon{stroke:var(--paper);stroke-width:1;stroke-linejoin:round}.f1{fill:light-dark(#f59ab9,#ffd2e2)}.f2{fill:light-dark(#8d2f58,#c9668f)}.f3{fill:light-dark(#4a0f2d,#8c3a60)}
+.seq{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}.seq b{font-size:22px;padding:8px 12px;background:var(--soft);border-radius:10px}.seq .q,.ana .q{color:var(--acc)}
+.txt p+p{margin-top:8px}.ana{text-align:center;font-size:20px;line-height:1.6}
+.ops{display:grid;gap:10px;margin-top:14px}.ops.fig,.ops.num{grid-template-columns:repeat(3,minmax(0,1fr))}.ops.q2,.ops.big{grid-template-columns:repeat(2,minmax(0,1fr))}
+.op{position:relative;background:var(--paper);border:3px solid transparent;border-radius:14px;padding:12px;min-height:54px;text-align:left}.fig .op{padding:22px 12px 10px}.fig .op svg{max-width:130px;margin:auto}.num .op{text-align:center;font-weight:600;font-size:19px}
+.op i{font-style:normal;font-size:13px;font-weight:600;position:absolute;top:4px;left:9px}.txt .op i,.num .op i{display:none}
+.op.sel{border-color:var(--ink);background:var(--soft)}.op.ce,.bt.ce{border-color:var(--ok);background:var(--paper);box-shadow:inset 0 0 0 2px var(--ok)}.op.er,.bt.er{border-color:var(--acc);border-style:dashed}.op.ce::after,.op.er::after{content:"Certa";position:absolute;right:8px;top:4px;font-size:13px;font-weight:600;color:var(--ok)}.op.er::after{content:"Sua resposta";color:var(--acc)}.op:disabled{opacity:1}
+details .op:not(.ce,.er){border-color:var(--soft)}.sud{margin-top:10px}
+.txt .op.ce,.txt .op.er{padding-top:26px}.num .op.ce,.num .op.er{padding-top:26px}
+.ex{margin-top:14px;padding:14px 16px;background:var(--ink);color:var(--bg);border-radius:14px}.ex strong{display:block}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:600;font-variant-numeric:tabular-nums}.prog{height:8px;background:var(--soft);border-radius:4px;margin:8px 0 18px;overflow:hidden}.prog i{display:block;height:100%;background:var(--acc)}
+.quiz{max-width:620px;margin:auto}.quiz h2{font-size:22px;margin-bottom:12px}
+.lista{display:grid;gap:3px;border-radius:18px;overflow:hidden;margin-top:16px}.lista>*{background:var(--paper);border:0;padding:16px;text-align:left;width:100%}.lista button b{display:block;font-size:18px}.lista button span{font-size:15px}
+section.b{margin-top:44px}section.b>p{margin-top:8px;max-width:62ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.chips button{min-height:44px;padding:8px 14px;border-radius:22px;border:2px solid var(--ink);background:none;font-size:15px}.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.nums{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin-top:16px}.nums button{min-height:48px;border-radius:10px;border:2px solid var(--ink);background:none;font-weight:600}.nums .r{background:var(--ink);color:var(--bg)}
+.iq{font-size:clamp(96px,30vw,168px);font-weight:800;line-height:.95;letter-spacing:-.05em}
+.med{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;padding:12px 16px}.med div{grid-column:1/-1;height:12px;background:var(--soft);border-radius:6px;overflow:hidden}.med div i{display:block;height:100%;background:var(--acc)}
+details{background:var(--paper);border-radius:14px;padding:4px 16px;margin-top:8px}summary{min-height:48px;display:flex;align-items:center;cursor:pointer;gap:8px;font-weight:600}details[open]{padding-bottom:16px}
+.pl{display:flex;justify-content:space-between;gap:12px;font-weight:600;margin-bottom:12px}.dica{min-height:48px}
+.luz,.sud{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:340px;margin:auto}.luz button{aspect-ratio:1;border:0;border-radius:16px;background:var(--paper)}.luz .on{background:var(--acc)}
+.letra{font-size:88px;font-weight:800;line-height:1.5;min-height:132px;text-align:center;background:var(--paper);border-radius:18px}.conta{font-size:52px;line-height:132px}
+.regra{text-align:center;font-weight:600;font-size:20px;padding:12px;background:var(--ink);color:var(--bg);border-radius:12px;margin-bottom:10px}.regra.alt{background:var(--acc);color:var(--on)}
+.tec{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin-top:14px}.tec.q{grid-template-columns:repeat(4,minmax(0,1fr))}.tec .bt{padding:8px 0}
+.palp{display:flex;gap:10px;justify-content:center;margin-top:14px}.palp b{width:54px;height:58px;display:grid;place-items:center;font-size:26px;background:var(--paper);border-radius:12px}.hist div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 12px;background:var(--paper);padding:9px 14px;margin-bottom:3px;border-radius:8px}.hist span{font-size:14px}
+.sud{grid-template-columns:repeat(4,minmax(0,1fr));gap:3px;background:var(--fig);border:3px solid var(--fig);max-width:290px}.sud button{aspect-ratio:1;border:0;background:var(--paper);font-size:26px;font-weight:600}.sud .fx{opacity:1;background:var(--soft);font-weight:800}.sud .sel{box-shadow:inset 0 0 0 4px var(--acc)}.sud button:nth-child(4n+2){margin-right:3px}.sud button:nth-child(n+5):nth-child(-n+8){margin-bottom:3px}
+@media(min-width:680px){.hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:36px}.lista.g2{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute;width:0" aria-hidden="true"><defs><pattern id="risca" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="2.4" height="6" fill="var(--fig)"/></pattern></defs></svg>
+<main id="app"></main>
+<script src="engine.js"></script><script src="dilemas.js"></script><script src="exercicios.js"></script>
+<script>{
+const $ = s => document.querySelector(s), app = $('#app'), AR = QI.AREAS, LV = ['', 'Fácil', 'Médio', 'Difícil'], MIN = 25;
+const get = (k, d) => { try { return JSON.parse(localStorage.getItem('qi_' + k)) ?? d; } catch { return d; } }, put = (k, v) => { try { localStorage.setItem('qi_' + k, JSON.stringify(v)); } catch {} };
+const seed = () => Math.floor(Math.random() * 2 ** 31);
+let view = 'inicio', T = get('andamento', null), qs = null, res = null, tick = 0, mem = 0, demo = null, tr = null, dl = get('dilema', null), ex = null;
+let pref = get('treino', { a: 'M', l: 1 }), lastTick = 0, apaga = false;
+const qset = () => qs || (qs = QI.teste(T.seed));
+const mmss = s => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`, pl = (n, a, b) => `${n} ${n === 1 ? a : b}`;
+const save = () => put('andamento', T);
+
+function opts(q, sel, rev, dis) {
+  return `<div class="ops ${q.type} ${q.big ? 'big' : ''}">${q.opts.map((h, i) => `<button class="op ${rev ? (i === q.ans ? 'ce' : i === sel ? 'er' : '') : i === sel ? 'sel' : ''}" data-o="${i}" aria-pressed="${i === sel}" ${q.type === 'fig' ? `aria-label="Opção ${'ABCDEF'[i]}"` : ''} ${dis ? 'disabled' : ''}><i>${'ABCDEF'[i]}</i>${h}</button>`).join('')}</div>`;
+}
+// fase de memória: 0 por ver, 1 a ver, 2 já visto
+function corpo(q, fase, sel, rev) {
+  if (q.area === 'E' && fase < 2) return fase ? `<h2>${q.pre}</h2><div class="paper">${q.show}</div><p class="dica" id="cont" style="padding-top:12px"></p>` : `<h2>${q.pre}</h2><div class="paper"><p>A imagem aparece uma vez só, durante ${q.sec} segundos. Depois vem a pergunta.</p><button class="bt forte" id="ver" style="margin-top:14px;width:100%">Mostrar</button></div>`;
+  return `<h2>${q.t}</h2>${q.stem ? `<div class="paper">${q.stem}</div>` : ''}${opts(q, sel, rev, rev)}`;
+}
+function conta(q, fim) { clearInterval(mem); let s = q.sec; const d = () => { const e = $('#cont'); if (e) e.textContent = `Some em ${s} s`; }; d(); mem = setInterval(() => { if (--s <= 0) { clearInterval(mem); fim(); } else d(); }, 1000); }
+const on = (s, f) => document.querySelectorAll(s).forEach(e => e.addEventListener('click', () => f(e)));
+function go(v, top = true) { clearInterval(tick); clearInterval(mem); EXERC.parar(); view = v; V[v](); if (top) scrollTo(0, 0); }
+const voltar = (t, p = 'inicio') => `<div class="bar"><button class="lk" id="volta">${p === 'inicio' ? 'Início' : 'Exercícios'}</button><span>${t}</span></div>`;
+
+const V = {
+  inicio() {
+    demo ||= { q: QI.GEN.M(QI.rng(20), 2), s: null };
+    const H = get('hist', []), D = get('perfil', null), R = get('rec', {}), d = demo;
+    app.innerHTML = `<div class="hero"><div><h1>Teste de QI e lógica</h1><p>30 perguntas em ${MIN} minutos, da mais fácil à mais difícil. No fim, recebe uma estimativa de QI e a explicação de cada erro.</p>
+    <div class="dois"><button class="bt forte" id="teste">${T ? 'Continuar o teste' : 'Começar o teste'}</button><button class="bt" id="treino">Treinar</button></div>${T ? `<p>Parou na pergunta ${T.i + 1}, com ${mmss(T.left)} restantes. <button class="lk" id="novo">Começar outro</button></p>` : ''}</div>
+    <div><div class="paper">${d.q.stem}</div>${opts(d.q, d.s, d.s !== null, d.s !== null)}<p class="fb" aria-live="polite" style="margin:0">${d.s === null ? 'Experimente: qual figura completa a grade?' : (d.s === d.q.ans ? 'Certo! ' : 'Não é essa. ') + d.q.ex + ' <button class="lk" id="outra">Outra</button>'}</p></div></div>
+    <section class="b"><h2>Dilemas</h2><p>15 situações, das simples às muito difíceis. Não há resposta certa e não contam para o QI: mostram o seu estilo de decisão.</p>
+    ${D ? `<p>Da última vez, o seu estilo principal foi <b>${D.map(k => ESTILOS[k][0]).join(' e ')}</b>.</p>` : ''}<button class="bt" id="dil" style="margin-top:14px">${dl ? 'Continuar os dilemas' : 'Começar os dilemas'}</button></section>
+    <section class="b"><h2>Exercícios</h2><p>Jogos curtos para praticar memória, lógica e raciocínio. Alguns minutos por dia bastam.</p><div class="lista g2">${EXERC.L.map(x => `<button data-e="${x[0]}"><b>${x[2]}</b><span>${x[1]}. ${x[3]}${R[x[0]] !== undefined ? ` <b style="font-size:15px;color:var(--acc)">Recorde: ${x[5](R[x[0]])}</b>` : ''}</span></button>`).join('')}</div></section>
+    ${H.length ? `<section class="b"><h2>As suas tentativas</h2><p>Repetir o teste costuma subir o resultado, porque já se conhece o formato. A primeira tentativa é a mais representativa.</p><div class="lista">${H.slice().reverse().map(h => `<div class="med"><span>${h.d}, ${h.ok} de 30 certas</span><b>${h.iq ?? 'sem estimativa'}</b>${h.iq ? `<div><i style="width:${Math.max(3, Math.min(100, (h.iq - 55) / .9))}%"></i></div>` : ''}</div>`).join('')}</div><button class="lk" id="apagar">${apaga ? 'Toque de novo para apagar tudo' : 'Apagar histórico'}</button></section>` : ''}
+    <section class="b"><h2>O que o número quer dizer</h2><p>É uma estimativa para treino e diversão, não um teste de QI oficial. A dificuldade das perguntas foi presumida, não medida com milhares de pessoas. Um QI válido exige um teste aplicado por psicólogo. Pensado para maiores de 16 anos.</p><p>Praticar os exercícios melhora sobretudo o desempenho neles próprios; não está provado que aumente o QI. Os seus dados ficam só neste aparelho.</p></section>`;
+    on('.hero .op', e => { d.s = +e.dataset.o; V.inicio(); }); on('#outra', () => { demo = { q: QI.GEN.M(QI.rng(seed()), 2), s: null }; V.inicio(); });
+    on('#teste', () => { if (!T) novo(); go('teste'); }); on('#novo', () => { novo(); go('teste'); }); on('#treino', () => go('treino'));
+    on('#dil', () => { if (!dl) dl = { i: 0, r: [], s: seed() }; go('dilema'); }); on('[data-e]', e => { ex = e.dataset.e; go('exerc'); });
+    on('#apagar', () => { if (apaga) put('hist', []); apaga = !apaga; V.inicio(); });
+  },
+  teste() {
+    const Q = qset(), q = Q[T.i], f = T.mem[T.i] || 0, n = T.r.filter(x => x !== null).length;
+    clearInterval(tick); lastTick = Date.now();
+    tick = setInterval(() => { const t = Date.now(); T.left -= Math.min(5, (t - lastTick) / 1000); lastTick = t; const e = $('#tempo'); if (e) e.textContent = mmss(Math.max(0, T.left)); save(); if (T.left <= 0) entregar(true); }, 1000);
+    if (T.rev) {
+      app.innerHTML = `<div class="quiz"><div class="bar"><span>${pl(n, 'respondida', 'respondidas')} de 30</span><span id="tempo">${mmss(T.left)}</span></div><h2 style="margin-top:20px">Entregar o teste?</h2><p>Toque num número para voltar à pergunta. As que estão por responder aparecem vazias e contam como erradas.</p><div class="nums">${T.r.map((x, i) => `<button data-i="${i}" class="${x !== null ? 'r' : ''}" aria-label="Pergunta ${i + 1}, ${x !== null ? 'respondida' : 'por responder'}">${i + 1}</button>`).join('')}</div><div class="dois"><button class="bt" id="ant">Voltar</button><button class="bt forte" id="ent">Entregar</button></div></div>`;
+      on('[data-i]', e => { T.i = +e.dataset.i; T.rev = 0; save(); go('teste'); }); on('#ant', () => { T.rev = 0; go('teste'); }); on('#ent', () => entregar(false)); return;
+    }
+    app.innerHTML = `<div class="quiz"><div class="bar"><button class="lk" id="sair">Pausar</button><span>${T.i + 1} de 30</span><span id="tempo">${mmss(T.left)}</span></div><div class="prog"><i style="width:${(T.i + 1) / .3}%"></i></div>${corpo(q, f, T.r[T.i])}
+    <div class="dois"><button class="bt" id="ant" ${T.i && f !== 1 ? '' : 'disabled'}>Anterior</button><button class="bt ${T.r[T.i] !== null ? 'forte' : ''}" id="prox" ${f === 1 ? 'disabled' : ''}>${T.i === 29 ? 'Terminar' : T.r[T.i] !== null ? 'Próxima' : 'Pular'}</button></div><button class="lk" id="ver30" ${f === 1 ? 'disabled' : ''}>Ver todas as perguntas</button></div>`;
+    on('.op', e => { T.r[T.i] = +e.dataset.o; save(); V.teste(); $(`[data-o="${e.dataset.o}"]`)?.focus({ preventScroll: true }); });
+    on('#sair', () => { if (f === 1) T.mem[T.i] = 2; save(); go('inicio'); }); on('#ant', () => { T.i--; save(); go('teste'); }); on('#prox', () => { if (T.i < 29) T.i++; else T.rev = 1; save(); go('teste'); }); on('#ver30', () => { T.rev = 1; go('teste'); });
+    on('#ver', () => { T.mem[T.i] = 1; save(); V.teste(); });
+    if (q.area === 'E' && f === 1) { const i = T.i; conta(q, () => { T.mem[i] = 2; save(); V.teste(); }); }
+  },
+  resultado() {
+    const { Q, r, e, ok, t, tempo } = res, err = Q.map((q, i) => [q, i]).filter(([q, i]) => r[i] !== q.ans);
+    const areas = Object.keys(AR).map(a => { const x = Q.map((q, i) => [q, i]).filter(([q]) => q.area === a), k = x.filter(([q, i]) => r[i] === q.ans).length; return [a, k, x.length, k / x.length]; }).sort((a, b) => b[3] - a[3]);
+    const X = v => 20 + (v - 55) / 90 * 320, Y = v => 112 - 96 * Math.exp(-(((v - 100) / 15) ** 2) / 2), cl = v => Math.max(55, Math.min(145, v));
+    const curve = (a, b) => { let p = `M${X(a)},112`; for (let v = a; v <= b; v++) p += `L${X(v).toFixed(1)},${Y(v).toFixed(1)}`; return p + `L${X(b)},112Z`; };
+    app.innerHTML = `<div class="quiz">${voltar(tempo ? 'O tempo acabou' : 'Teste entregue')}
+    ${e ? `<h2 style="margin-top:14px">QI estimado</h2><p class="iq">${e.iq}</p><p>O valor provável fica entre <b>${e.lo}</b> e <b>${e.hi}</b>. A média é 100.</p>
+    <svg viewBox="0 0 360 136" role="img" aria-label="Curva de distribuição do QI com o seu resultado em ${e.iq}" style="margin-top:14px"><path d="${curve(55, 145)}" fill="var(--paper)"/><path d="${curve(cl(e.lo), cl(e.hi))}" fill="var(--acc)" opacity=".45"/><line x1="${X(cl(e.iq))}" x2="${X(cl(e.iq))}" y1="8" y2="112" stroke="var(--ink)" stroke-width="3"/>${[55, 70, 85, 100, 115, 130, 145].map(v => `<text x="${X(v)}" y="130" text-anchor="middle" font-size="13" fill="var(--ink)">${v}</text>`).join('')}</svg>` : `<h2 style="margin-top:14px">Poucas respostas para estimar o QI</h2><p>Responda a pelo menos 15 perguntas para receber uma estimativa.</p>`}
+    <p style="margin-top:12px">${ok} de 30 certas em ${mmss(t)}. É uma estimativa para treino, não um diagnóstico.</p>
+    <div class="dois"><button class="bt" id="cop">Copiar resultado</button><button class="bt forte" id="fraco">Treinar ${AR[areas[5][0]].toLowerCase()}</button></div>
+    <section class="b"><h2>Por área</h2><p>Mais forte em ${AR[areas[0][0]].toLowerCase()}. Mais a ganhar em ${AR[areas[5][0]].toLowerCase()}.</p><div class="lista">${areas.map(([a, k, n, p]) => `<div class="med"><span>${AR[a]}</span><b>${k} de ${n}</b><div><i style="width:${p * 100}%"></i></div></div>`).join('')}</div></section>
+    <section class="b"><h2>${err.length ? 'Rever os erros' : 'Nenhum erro'}</h2>${err.map(([q, i]) => `<details data-i="${i}"><summary>${i + 1}. ${AR[q.area]}, ${LV[q.lv].toLowerCase()}${r[i] === null ? ' (sem resposta)' : ''}</summary></details>`).join('')}</section></div>`;
+    document.querySelectorAll('details').forEach(d => d.addEventListener('toggle', () => { const i = +d.dataset.i, q = Q[i]; if (d.open && d.children.length < 2) d.insertAdjacentHTML('beforeend', `<div><p style="margin-bottom:10px"><b>${q.t}</b></p>${q.stem || q.show}${opts(q, r[i], true, true)}<div class="ex">${q.ex}</div></div>`); }));
+    on('#volta', () => go('inicio')); on('#fraco', () => { pref = { a: areas[5][0], l: 1 }; put('treino', pref); tr = null; go('treino'); });
+    on('#cop', async b => { try { await navigator.clipboard.writeText(`Teste de QI e lógica: ${e ? `QI estimado ${e.iq} (entre ${e.lo} e ${e.hi}), ` : ''}${ok} de 30 certas em ${mmss(t)}.`); b.textContent = 'Copiado'; } catch { b.textContent = 'Não foi possível copiar'; } });
+  },
+  treino() {
+    if (!tr) tr = { ok: 0, n: 0 }; if (!tr.q) { const a = pref.a === 'X' ? 'MNLARE'[Math.floor(Math.random() * 6)] : pref.a; let q, k = 0; do q = QI.GEN[a](QI.rng(seed()), pref.l); while ((tr.u ||= []).includes(a + q.kind) && ++k < 6); tr.u = [...tr.u, a + q.kind].slice(-8); Object.assign(tr, { q, s: null, f: 0 }); }
+    const { q, s, f } = tr, rev = s !== null;
+    app.innerHTML = `<div class="quiz">${voltar(tr.n ? `${tr.ok} de ${tr.n} certas` : 'Treino sem tempo')}<div class="chips" role="group" aria-label="Tema">${[...Object.entries(AR), ['X', 'Tudo']].map(([k, n]) => `<button data-a="${k}" aria-pressed="${pref.a === k}">${n}</button>`).join('')}</div><div class="chips" role="group" aria-label="Dificuldade">${[1, 2, 3].map(l => `<button data-l="${l}" aria-pressed="${pref.l === l}">${LV[l]}</button>`).join('')}</div>${corpo(q, f, s, rev)}
+    <div aria-live="polite">${rev ? `<div class="ex"><strong>${s === q.ans ? 'Certo!' : 'Não é essa.'}</strong>${q.ex}</div>` : ''}</div>${f === 1 ? '' : `<button class="bt ${rev ? 'forte' : ''}" id="nx" style="width:100%;margin-top:14px">${rev ? 'Próxima pergunta' : 'Trocar de pergunta'}</button>`}</div>`;
+    const nova = () => { clearInterval(mem); tr.q = null; V.treino(); };
+    on('#volta', () => go('inicio')); on('[data-a]', e => { pref.a = e.dataset.a; put('treino', pref); nova(); }); on('[data-l]', e => { pref.l = +e.dataset.l; put('treino', pref); nova(); });
+    on('.op', e => { tr.s = +e.dataset.o; tr.n++; if (tr.s === q.ans) tr.ok++; V.treino(); $('#nx').focus({ preventScroll: true }); $('.ex').scrollIntoView({ block: 'nearest' }); }); on('#nx', () => { nova(); scrollTo(0, 0); });
+    on('#ver', () => { tr.f = 1; V.treino(); conta(q, () => { tr.f = 2; V.treino(); }); });
+  },
+  dilema() {
+    if (dl.i >= DILEMAS.length) return V.perfil();
+    const [l, t, s, o, j] = DILEMAS[dl.i], k = QI.rng(dl.s + dl.i).shuf(Object.keys(o)), r = dl.r[dl.i];
+    app.innerHTML = `<div class="quiz">${voltar(`${dl.i + 1} de ${DILEMAS.length}`)}<div class="prog"><i style="width:${(dl.i + 1) / DILEMAS.length * 100}%"></i></div><p>${LV[l]}</p><h2>${t}</h2><div class="paper"><p>${s}</p></div><p style="margin-top:14px"><b>O que você faria?</b></p><div class="ops txt">${k.map(x => `<button class="op ${r === x ? 'sel' : ''}" data-k="${x}" aria-pressed="${r === x}">${o[x]}</button>`).join('')}</div><div aria-live="polite">${r ? `<div class="ex"><strong>O que está em jogo</strong>${j}</div>` : ''}</div><div class="dois"><button class="bt" id="ant" ${dl.i ? '' : 'disabled'}>Anterior</button><button class="bt forte" id="prox" ${r ? '' : 'disabled'}>${dl.i === DILEMAS.length - 1 ? 'Ver o meu estilo' : 'Próximo'}</button></div></div>`;
+    const sv = () => put('dilema', dl);
+    on('#volta', () => go('inicio')); on('[data-k]', e => { dl.r[dl.i] = e.dataset.k; sv(); V.dilema(); $(`[data-k="${e.dataset.k}"]`).focus({ preventScroll: true }); $('.ex').scrollIntoView({ block: 'nearest' }); }); on('#ant', () => { dl.i--; sv(); go('dilema'); }); on('#prox', () => { dl.i++; sv(); go('dilema'); });
+  },
+  perfil() {
+    const c = Object.keys(ESTILOS).map(k => [k, dl.r.filter(x => x === k).length]).sort((a, b) => b[1] - a[1]), top = c.filter(x => x[1] === c[0][1]).map(x => x[0]), n = DILEMAS.length;
+    const fase = a => { const m = {}; DILEMAS.forEach((d, i) => { if (d[0] === a) m[dl.r[i]] = (m[dl.r[i]] || 0) + 1; }); const x = Math.max(...Object.values(m)), z = Object.keys(m).filter(k => m[k] === x); return z.map(k => ESTILOS[k][0].toLowerCase()).join(' e '); };
+    put('perfil', top);
+    app.innerHTML = `<div class="quiz">${voltar('Dilemas concluídos')}<h2 style="margin-top:14px">O seu estilo de decisão</h2><p class="iq" style="font-size:clamp(40px,12vw,68px);line-height:1.05;margin-top:6px">${top.map(k => ESTILOS[k][0]).join(' e ')}</p>${top.map(k => `<p style="margin-top:12px">${ESTILOS[k][1]} ${ESTILOS[k][2]}</p>`).join('')}<div class="lista">${c.map(([k, v]) => `<div class="med"><span>${ESTILOS[k][0]}</span><b>${v} de ${n}</b><div><i style="width:${v / n * 100}%"></i></div></div>`).join('')}</div><p style="margin-top:16px">Nos dilemas fáceis prevaleceu ${fase(1)}; nos difíceis, ${fase(3)}.</p><p style="margin-top:8px">Nenhum estilo é melhor que outro. É um retrato destas 15 respostas, não um teste de personalidade.</p><div class="dois"><button class="bt" id="ref">Responder de novo</button><button class="bt forte" id="fim">Concluir</button></div></div>`;
+    on('#ref', () => { dl = { i: 0, r: [], s: seed() }; put('dilema', dl); go('dilema'); }); on('#volta', () => go('inicio')); on('#fim', () => { dl = null; put('dilema', null); go('inicio'); });
+  },
+  exerc() {
+    const x = EXERC.L.find(e => e[0] === ex), R = get('rec', {}), tela = (h, f) => { app.innerHTML = `<div class="quiz">${voltar(x[1])}<h2 style="margin:14px 0 8px">${x[2]}</h2><div id="cx">${h}</div></div>`; on('#volta', () => go('inicio')); f(); };
+    const joga = () => { EXERC.parar(); tela('', () => x[4]($('#cx'), (p, t) => { EXERC.parar(); const old = R[ex], rec = p > 0 && (old === undefined || p > old); if (rec) { R[ex] = p; put('rec', R); } setTimeout(() => view === 'exerc' && tela(`<div class="paper"><h3>${rec ? 'Novo recorde' : 'Fim'}</h3><p style="margin-top:6px">${t}${!rec && old !== undefined ? ` O seu recorde: ${x[5](old)}.` : ''}</p></div><div class="dois"><button class="bt" id="out">Outro exercício</button><button class="bt forte" id="dn">Jogar de novo</button></div>`, () => { on('#dn', joga); on('#out', () => { const i = EXERC.L.indexOf(x); ex = EXERC.L[(i + 1) % 6][0]; go('exerc'); }); }), 500); })); };
+    tela(`<p>${x[3]}</p><button class="bt forte" id="ini" style="width:100%;margin-top:16px">Começar</button>`, () => on('#ini', joga));
+  }
+};
+function novo() { T = { seed: seed(), i: 0, r: Array(30).fill(null), mem: {}, left: MIN * 60, rev: 0 }; qs = null; save(); }
+function entregar(tempo) {
+  const Q = qset(), r = T.r, h = Q.map((q, i) => r[i] === q.ans), ok = h.filter(Boolean).length, e = r.filter(x => x !== null).length >= 15 ? QI.estima(Q, h) : null, H = get('hist', []);
+  res = { Q, r, e, ok, t: MIN * 60 - Math.max(0, T.left), tempo };
+  H.push({ d: new Date().toLocaleDateString('pt-BR'), iq: e && e.iq, ok }); put('hist', H.slice(-20)); T = null; qs = null; put('andamento', null); go('resultado');
+}
+addEventListener('keydown', e => { if (!['teste', 'treino'].includes(view) || e.ctrlKey || e.metaKey || e.altKey) return; const i = '123456'.indexOf(e.key); if (e.key.length === 1 && i >= 0) document.querySelector(`.op[data-o="${i}"]:not(:disabled)`)?.click(); });
+const ini = d => { if (d?.view === 'teste' && T || d?.view === 'dilema' && dl || d?.view === 'treino') view = d.view; else if (d?.view === 'exerc') { ex = d.ex; view = 'exerc'; } go(view); };
+window.claude?.hot?.snapshot?.(() => ({ view, ex }));
+window.claude?.hot?.ready ? window.claude.hot.ready(ini) : ini(window.claude?.hot?.data);
+}</script></body></html>
